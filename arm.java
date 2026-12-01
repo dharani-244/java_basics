@@ -18,7 +18,7 @@ public class arm {
             System.out.println("Armstrong Number");
         else
             System.out.println("Not an Armstrong Number");
-    }
+    
     }
     
 }
